@@ -1,0 +1,1 @@
+Week 7 Task 4 - sample document stored in a private S3 bucket.
