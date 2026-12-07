@@ -1,0 +1,10 @@
+.git
+.gitignore
+.env
+.env.example
+venv/
+__pycache__/
+*.pyc
+scripts/
+docs/
+sample_docs/
