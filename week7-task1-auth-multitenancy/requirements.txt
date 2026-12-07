@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+sqlalchemy>=2.0
+psycopg2-binary
+python-jose[cryptography]
+bcrypt
+python-dotenv
+python-multipart
+httpx
+httpx2
+pytest
